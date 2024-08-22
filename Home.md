@@ -1,7 +1,3 @@
-# vaultwarden
-
-Vaultwarden is a reimplementation of Bitwarden in the Rust programming language, designed to offer greater flexibility. Bitwarden's self-hosting option is distributed in a containerized form, which is essentially a one-size-fits-all solution and may not include all its features immediately out of the box, though the overall service and support is reportedly excellent. Vaultwarden, on the other hand, allows for more customization in installation and has less overhead.[^1] While Bitwarden, built on Microsoft's tech stack with .NET and MySQL, requires around 2 GB of memory, Vaultwarden reportedly uses only about 60 MB.[^2] However, unlike Bitwarden, Vaultwarden does not include a reverse proxy by default, requiring manual setup for that component.
-
 # prerequisites
 
 The setup guide will use Docker and Docker Compose, which typically comes separate from Docker. [Docker](https://www.docker.com/) operates similarly to virtual machines but runs containers that share the host operating system and virtualize only at the software level. This approach offers advantages in portability and security. Details on its benefits, however, will be kept minimal in this guide. Personally, I elected to use Docker as means for practicing with the application.
@@ -55,7 +51,3 @@ $ sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin do
 $ sudo curl -L "https://github.com/docker/compose/releases/latest/download/docker-compose-linux-$(uname -m)" -o /usr/local/bin/docker-compose
 $ sudo chmod +x /usr/local/bin/docker-compose
 ```
-
-
-- [^1]: https://github.com/dani-garcia/vaultwarden temp text
-- [^2]: https://www.youtube.com/watch?v=xdiUoXwjahk temp text
