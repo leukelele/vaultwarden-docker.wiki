@@ -57,5 +57,5 @@ $ sudo chmod +x /usr/local/bin/docker-compose
 ```
 
 
-[^1]: https://github.com/dani-garcia/vaultwarden
-[^2]: https://www.youtube.com/watch?v=xdiUoXwjahk
+[^1]: https://github.com/dani-garcia/vaultwarden temp text
+[^2]: https://www.youtube.com/watch?v=xdiUoXwjahk temp text
