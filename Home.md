@@ -55,3 +55,7 @@ $ sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin do
 $ sudo curl -L "https://github.com/docker/compose/releases/latest/download/docker-compose-linux-$(uname -m)" -o /usr/local/bin/docker-compose
 $ sudo chmod +x /usr/local/bin/docker-compose
 ```
+
+
+[^1]: https://github.com/dani-garcia/vaultwarden
+[^2]: https://www.youtube.com/watch?v=xdiUoXwjahk
